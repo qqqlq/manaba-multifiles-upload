@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "筑波大学 manaba 複数ファイル添付",
+  "version": "1.0.0",
+  "description": "筑波大学の manaba で、レポートに添付するファイルをまとめて選択できます。",
+  "content_scripts": [
+    {
+      "matches": ["https://manaba.tsukuba.ac.jp/ct/course_*_report_*"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}

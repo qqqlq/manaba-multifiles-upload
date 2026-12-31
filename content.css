@@ -1,0 +1,23 @@
+.tsukuba-manaba-batch {
+  margin-block: 6px 8px;
+}
+
+.tsukuba-manaba-batch button {
+  font: inherit;
+  color: #25431c;
+  background: #f9fff4;
+  border: 1px solid #72945a;
+  border-radius: 4px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.tsukuba-manaba-batch button:disabled {
+  color: #555;
+  cursor: default;
+}
+
+.tsukuba-manaba-batch [role="status"]:not(:empty) {
+  margin-block: 6px;
+  overflow-wrap: anywhere;
+}
